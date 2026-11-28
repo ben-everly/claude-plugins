@@ -75,8 +75,7 @@ there are none>
   and Condition. Then stop. No category, no severity, no Criteria, Cause,
   Consequence or Corrective action.
 - **`Needs Input`** — all of it except category and severity, and Corrective
-  action holds the blocking question alone — no options, no recommendation, no
-  Skip:
+  action holds the blocking question alone — no options, no recommendation:
 
   ```markdown
   ### Corrective action
@@ -136,9 +135,14 @@ Cite the source when you have one.
 
 ### Corrective action
 
-One bullet per direction, lettered sequentially, with Skip always among them.
-Even an obvious single fix is **A**, with Skip as the next letter — there is no
-unlabeled "fix it" recommendation, so the user can answer by letter.
+One bullet per direction, lettered sequentially. Even an obvious single fix is
+**A** — there is no unlabeled "fix it" recommendation, so the user can answer by
+letter.
+
+List Skip, as the last letter, only when a reasonable reviewer could decline the
+fix — the problem is real, but the fix's gain may not justify its cost. An
+obvious fix, like a typo, lists **A** alone. A fix that would change nothing
+meaningful is `Not a Problem`, not a Skip.
 
 **Options and a question never appear together.** A question that chooses
 between directions is what the tradeoffs already say, so fold it into them. A
