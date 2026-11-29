@@ -22,8 +22,13 @@ true for it to hold — that is what the investigation checks.
 ### 2. Read the code and check the claim
 
 Read the code at the brief's `ref`; when none is given, read the working tree.
-When the brief gives a `diff`, run `git diff <diff>` to see the change under
-review — or, when it starts with `gh pr diff`, run it as given.
+When a `ref` is given, everything you look at — file contents, searches, file
+lists, history, blame — must come from that commit, never the working tree,
+except files git ignores. Paths in the brief are relative to the repo root, and
+searches cover the whole repo, not just the current directory. Pass the `ref`,
+with this rule, to every Explore agent you dispatch. When the brief gives a
+`diff`, run `git diff <diff>` to see the change under review — or, when it
+starts with `gh pr diff`, run it as given.
 
 Identify the code the claim references and read it yourself. Dispatch an Explore
 agent only when finding it is a search in its own right, and have it hand back
@@ -36,10 +41,11 @@ Stop here when the read alone disproves the claim and render the
 ### 3. Fan out parallel Explore agents
 
 Dispatch Explore agents concurrently — in a single message — one per applicable
-dimension below. Give each agent three things: the claim, the `path:line`s from
-step 2 so every dimension works the same code, and its own question from the
-list. Ask each to cite what it returns — `path:line`, commit SHA, or URL — since
-every section of the report has to rest on one.
+dimension below. Give each agent the claim, the `path:line`s from step 2 so
+every dimension works the same code, its own question from the list, and — when
+the brief gives one — the `ref` with step 2's rule. Ask each to cite what it
+returns — `path:line`, commit SHA, or URL — since every section of the report
+has to rest on one.
 
 Cover each dimension that has substance; skip one only when it is plainly not
 applicable or the claim is trivial, and note that you skipped it.

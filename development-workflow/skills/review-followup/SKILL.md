@@ -31,12 +31,21 @@ one, otherwise as a status on the numbered issue list.
 
 ### 2. Investigate every issue
 
-Invoke the `investigate-issue` skill on every issue, without waiting for one
-report before starting the next. Reports that arrive early are kept until their
-issue comes up.
+First check the working tree (`git status --porcelain`). If it has staged or
+unstaged changes, or an untracked file an issue cites, stop and ask the user to
+commit them — or stash them if the review didn't cover them: investigations read
+a commit, so they can't see uncommitted work.
+
+Then invoke the `investigate-issue` skill on every issue, without waiting for
+one report before starting the next. Reports that arrive early are kept until
+their issue comes up.
 
 Each time `investigate-issue` is invoked — here or on any re-invocation below —
-record `HEAD` as that report's **baseline**. A new report replaces an issue's
+record the commit SHA (`git rev-parse HEAD`) as that report's **baseline** and
+pass that SHA as the brief's `ref`, so the investigation reads that commit and
+not a working tree a fix may be editing. Give the brief's `diff` as the reviewed
+change written as a range from the SHA it started at to the baseline; leave
+`diff` out when it can't be written that way. A new report replaces an issue's
 current one only if it was dispatched after it; discard any other.
 
 **Check a report against its baseline before using it** — to present it, hold
@@ -46,8 +55,8 @@ report cites; if the diff changes something the verdict rests on, re-invoke
 
 ### 3. Walkthrough — one issue at a time
 
-Take the issues in order, looping the following steps: 1 → 2 → 3 → next issue.
-Never start on an issue while an investigation of it is in progress.
+Take the issues in order, looping the following substeps: 1 → 2 → 3 → next
+issue. Never start on an issue while an investigation of it is in progress.
 
 #### 1. Check the report
 
@@ -60,7 +69,7 @@ list), say so in one line ("Issue k held: Not a Problem, listed at the end") and
 move on without presenting it, the way an acknowledgment does (substep 3): any
 reopened issue, else the first issue the walk hasn't reached, else step 4. Clear
 the hold when the issue is presented again. Otherwise carry the report into the
-next step; don't re-derive or reshape it.
+next substep; don't re-derive or reshape it.
 
 #### 2. Present the current issue
 
