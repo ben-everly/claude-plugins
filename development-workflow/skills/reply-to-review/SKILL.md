@@ -56,7 +56,7 @@ Fixed in <short SHA>. <One-sentence description of the change.>
 ```
 
 ```text
-Discussed and decided not to fix because <reason>.
+Decided not to fix because <reason>.
 ```
 
 Name every commit that fixed it (`Fixed in <sha1>, <sha2>.`). An issue that was
@@ -66,7 +66,7 @@ answers by its `identifier` or a few words of the comment:
 
 ```text
 - <point>: Fixed in <short SHA>. <One-sentence description of the change.>
-- <point>: Discussed and decided not to fix because <reason>.
+- <point>: Decided not to fix because <reason>.
 ```
 
 Keep replies short and factual, with no thanks or praise for the reviewer.
