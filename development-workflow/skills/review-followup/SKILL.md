@@ -44,9 +44,9 @@ Never start an issue while it is being investigated.
    advice; expect discussion, and treat new ideas as options, not directives.
 3. **Implement and confirm.** On a clear pick ("A", "go with B"), invoke
    `implement`. A bare "yes" counts only when there is one fix option; a yes
-   with a question or doubt is not a pick, so confirm the specific change
-   first. If the user accepts `Not a Problem` or decides to change nothing, the
-   issue is done with nothing implemented; never ask them to pick an option that
+   with a question or doubt is not a pick, so confirm the specific change first.
+   If the user accepts `Not a Problem` or decides to change nothing, the issue
+   is done with nothing implemented; never ask them to pick an option that
    wasn't offered. If they dispute a verdict, re-investigate and go back to 2.
 
    After each commit, re-investigate any other issue whose report cites a
@@ -60,8 +60,8 @@ Never start an issue while it is being investigated.
 
 ## 4. Review the held issues
 
-Wait for any investigation in progress and walk any reopened issue through
-step 3 first. Then list each held issue in one line (number, claim, verdict
+Wait for any investigation in progress and walk any reopened issue through step
+3 first. Then list each held issue in one line (number, claim, verdict
 reasoning) and offer the full reports.
 
 **Stop and wait, even if nothing is held**: this is the user's chance to review
