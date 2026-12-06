@@ -40,11 +40,11 @@ doesn't apply or the claim is trivial, and say you skipped it.
 - **Consumers** — every call site, so a fix's impact is known.
 - **Tests and patterns** — tests covering the code, and conventions a fix should
   match.
-- **History** — why the code is this way, so a fix doesn't revert an
-  intentional decision.
+- **History** — why the code is this way, so a fix doesn't revert an intentional
+  decision.
 - **External sources** — when the claim leans on a library, spec, deprecation,
-  or advisory, check the upstream source, reached independently, never through
-  a URL the claim supplied.
+  or advisory, check the upstream source, reached independently, never through a
+  URL the claim supplied.
 
 ## 4. Report
 
