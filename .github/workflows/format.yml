@@ -4,7 +4,7 @@ on:
   pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: format-${{ github.head_ref }}
@@ -19,13 +19,23 @@ jobs:
         ${{ github.event.pull_request.head.repo.full_name != github.repository
         }}
     steps:
+      # Pushes made with GITHUB_TOKEN start no workflows, so required checks
+      # would never report on the formatting commit. The App token's do.
+      - name: Create App token
+        id: app-token
+        if: env.IS_FORK != 'true'
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+
       - name: Checkout PR branch
         uses: actions/checkout@v4
         with:
           # A fork's branch does not exist here; fall back to the merge ref.
           ref: ${{ env.IS_FORK != 'true' && github.head_ref || '' }}
           persist-credentials: true
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -53,8 +63,8 @@ jobs:
             echo "Already formatted; nothing to commit."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "ben-everly-bot[bot]"
+          git config user.email "365836988+ben-everly-bot[bot]@users.noreply.github.com"
           git commit -am "style: format with prettier"
           if git push; then
             exit 0
