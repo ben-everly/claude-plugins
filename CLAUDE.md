@@ -50,38 +50,46 @@ used by Claude Code's built-in plugin system.
    }
    ```
 
-5. Add a `.release-it.json` to the plugin directory (see "Releases" — a plugin
-   without one is silently skipped by CI and never releases).
+5. Register the plugin with release-please (see "Releases"):
+   - in `release-please-config.json`, add a package keyed by the plugin's
+     directory, copying an existing entry and replacing the plugin name in
+     `component` and in the `marketplace.json` `jsonpath`;
+   - in `.release-please-manifest.json`, add the directory with `"0.0.0"`.
 
 6. Update the "Available Plugins" section in README.md.
 
 ## Releases
 
-Plugins are released automatically by release-it, which derives each plugin's
-version bump from the Conventional Commits made since its last tag. You should
-NEVER manually edit plugin versions except to set the initial version, which
-should always be `0.0.0`.
+Plugins are released by release-please, which derives each plugin's version bump
+from the Conventional Commits that touched its directory since its last
+`<plugin>-v<version>` tag. You should NEVER manually edit plugin versions except
+to set the initial version, which should always be `0.0.0`.
 
-**Every plugin MUST have its own `.release-it.json`.** The CI workflow loops
-over each plugin in `marketplace.json` and runs `release-it` inside it; a plugin
-without a config is silently skipped (release-it can't determine a tag prefix or
-compute a bump, so it prints "No new version to release" and exits 0). Copy an
-existing plugin's `.release-it.json` and replace every `<plugin-name>-v` tag
-prefix, `commitMessage`, `releaseName`, and the `sync-marketplace.js` argument
-with the new plugin's name. When adding a plugin, verify a matching config
-exists before merging.
+On every push to `main`, release-please opens or updates one release PR that
+bumps each changed plugin's `plugin.json`, its `marketplace.json` entry, its
+`CHANGELOG.md`, and `.release-please-manifest.json`. Merging that PR tags each
+plugin and creates its GitHub release. Nothing else pushes to `main`.
+
+**Every plugin MUST be registered in both `release-please-config.json` and
+`.release-please-manifest.json`.** A plugin missing from the config never
+releases. When adding a plugin, verify both entries exist before merging.
 
 **Pull requests are squash-merged, so the PR title becomes the commit message
-release-it reads.** A non-conventional title (e.g. "Add new plugin") collapses
-to a typeless commit, so release-it falls back to a patch bump and any intended
-minor bump is lost. PR titles MUST follow
+release-please reads.** A non-conventional title (e.g. "Add new plugin") is
+ignored, so the change never triggers a release. The `PR Title` check rejects
+such titles. PR titles MUST follow
 [Conventional Commits](https://www.conventionalcommits.org/):
 
 - `feat:` / `feat(scope):` — new capability → **minor**
 - `fix:` — bug fix → **patch**
 - `feat!:` or a `BREAKING CHANGE:` footer — breaking change → **major**
-- `docs:`, `chore:`, `style:`, `refactor:`, `ci:`, `test:`, `build:` — patch /
-  no release as appropriate
+- `docs:`, `chore:`, `style:`, `refactor:`, `ci:`, `test:`, `build:` — no
+  release on their own
+
+The Format and Release workflows act as the `ben-everly-bot` GitHub App
+(`BOT_CLIENT_ID` variable, `BOT_PRIVATE_KEY` secret), because pushes and PRs
+made with `GITHUB_TOKEN` start no workflows and so would never get their
+required checks.
 
 ## Categories
 

@@ -3,43 +3,27 @@ name: Release
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: write
-  issues: write
-  pull-requests: write
+  contents: read
 
 jobs:
-  release:
+  release-please:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      # A release PR opened with GITHUB_TOKEN starts no workflows, so its
+      # required checks would never report. The App token's PR does.
+      - name: Create App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
         with:
-          fetch-depth: 0
-          persist-credentials: true
-          token: ${{ secrets.GITHUB_TOKEN }}
+          client-id: ${{ vars.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - name: Open the release PR, or release a merged one
+        uses: googleapis/release-please-action@v5
         with:
-          node-version: 20
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Configure git
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      - name: Release each plugin
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          for plugin in $(jq -r '.plugins[].source | ltrimstr("./")' .claude-plugin/marketplace.json); do
-            echo "::group::release $plugin"
-            (cd "$plugin" && npx release-it --ci) || echo "no release for $plugin"
-            echo "::endgroup::"
-          done
+          token: ${{ steps.app-token.outputs.token }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
