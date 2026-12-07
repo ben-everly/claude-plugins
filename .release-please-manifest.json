@@ -1,0 +1,9 @@
+{
+  "development-workflow": "1.23.0",
+  "intelephense": "0.1.1",
+  "conventional-branches": "0.1.1",
+  "ticket-branches": "0.1.1",
+  "git-flow": "0.1.1",
+  "product-discovery": "0.2.1",
+  "brainpower": "0.3.1"
+}
