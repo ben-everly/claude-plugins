@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.24.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.23.0...development-workflow-v1.24.0) (2026-12-08)
+
+
+### Features
+
+* **development-workflow:** add merge-branch skill ([#52](https://github.com/ben-everly/claude-plugins/issues/52)) ([962c85c](https://github.com/ben-everly/claude-plugins/commit/962c85cdfcc3d2c24b08987f21b36801e7613d2e))
+
 ## [1.23.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.22.0...development-workflow-v1.23.0) (2026-12-04)
 
 ### Features
