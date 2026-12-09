@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.25.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.24.0...development-workflow-v1.25.0) (2026-12-09)
+
+
+### Features
+
+* **development-workflow:** add fix-review skill ([#54](https://github.com/ben-everly/claude-plugins/issues/54)) ([3855b84](https://github.com/ben-everly/claude-plugins/commit/3855b84b8f988808cf8f01804aaa838af6fc6fbc))
+* **development-workflow:** commit corrections as fixup! and amend! commits ([#56](https://github.com/ben-everly/claude-plugins/issues/56)) ([34a26c0](https://github.com/ben-everly/claude-plugins/commit/34a26c01f8eb3ebaa29ad24d51a16329e0fc1cc0))
+
 ## [1.24.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.23.0...development-workflow-v1.24.0) (2026-12-08)
 
 
