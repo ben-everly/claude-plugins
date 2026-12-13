@@ -26,9 +26,8 @@ Ask these before changing anything:
 - **Existing branch** — fetch, then look for a branch for the ticket, locally
   and on the remote. If one exists and it is unclear whether it was for
   different work, ask whether to use it or start another.
-- **Worktree location** — use the location the user's or project's
-  instructions name, without asking. Ask only when they name none. Skip for
-  branch only.
+- **Worktree location** — use the location the user's or project's instructions
+  name, without asking. Ask only when they name none. Skip for branch only.
 
 ## 3. Create the branch
 
