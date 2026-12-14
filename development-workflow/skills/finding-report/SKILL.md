@@ -1,9 +1,8 @@
 ---
 name: finding-report
 description:
-  Use when asked to write up a finding you already have the investigation for —
-  a claim, its verdict, and the evidence behind it — as a standalone report. Not
-  for judging whether a claim holds.
+  Use only when the user names the finding-report skill. For any other finding
+  report, use technical-writing.
 ---
 
 # Finding Report

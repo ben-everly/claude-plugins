@@ -1,6 +1,8 @@
 ---
 name: pr-authoring
-description: Use when writing or drafting a GitHub pull request's body.
+description:
+  Use only when the user names the pr-authoring skill. For any other PR body,
+  use technical-writing.
 ---
 
 # PR Body Authoring

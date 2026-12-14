@@ -1,6 +1,8 @@
 ---
 name: bug-report
-description: Use when asked to write up a bug as a filable report.
+description:
+  Use only when the user names the bug-report skill. For any other bug report,
+  use technical-writing.
 ---
 
 # Bug Report
