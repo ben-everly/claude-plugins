@@ -21,10 +21,10 @@ Never start an issue while it is being investigated.
 1. **Check the report.** Wait for it if needed. If it is `Not a Problem`, hold
    the issue: note the hold, say "Issue k held: Not a Problem, listed at the
    end" and go to the next issue. Otherwise present it unchanged.
-2. **Present** it as `## Issue k of N`, rendered per `finding-report`. If it
-   ends in a blocking question, wait for the answer, re-investigate, and present
-   the new report. **Then stop and wait. No menu.** The Recommendation is
-   advice; expect discussion, and treat new ideas as options, not directives.
+2. **Present** it as `## Issue k of N`. If it ends in a blocking question, wait
+   for the answer, re-investigate, and present the new report. **Then stop and
+   wait. No menu.** The Recommendation is advice; expect discussion, and treat
+   new ideas as options, not directives.
 3. **Implement and confirm.** On a clear pick ("A", "go with B"), invoke
    `implement`. A bare "yes" counts only when there is one fix option; a yes
    with a question or doubt is not a pick, so confirm the specific change first.
