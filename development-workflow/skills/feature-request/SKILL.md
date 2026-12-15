@@ -1,6 +1,8 @@
 ---
 name: feature-request
-description: Use when asked to make a feature request.
+description:
+  Use only when the user names the feature-request skill. For any other feature
+  request, use technical-writing.
 ---
 
 # Feature Request

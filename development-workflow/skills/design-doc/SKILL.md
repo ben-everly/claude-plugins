@@ -1,6 +1,8 @@
 ---
 name: design-doc
-description: Use when the user requests a Google-style design doc.
+description:
+  Use only when the user names the design-doc skill. For any other design doc,
+  use technical-writing.
 ---
 
 # Design Doc

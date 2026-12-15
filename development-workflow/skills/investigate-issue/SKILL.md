@@ -10,7 +10,7 @@ description:
 ## Overview
 
 Gather what the `development-workflow:investigator` agent needs to judge one
-claim, dispatch it, and return its `finding-report` unchanged.
+claim, dispatch it, and return its finding report unchanged.
 
 ## Workflow
 

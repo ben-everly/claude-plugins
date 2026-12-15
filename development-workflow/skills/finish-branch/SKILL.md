@@ -29,7 +29,7 @@ If no target can be resolved, do nothing and notify the user.
 - If the working tree is dirty, ask whether to commit first.
 - Push the branch with the `push` skill. If the push does not complete, stop.
 - Check for an existing PR/MR for the branch.
-- Invoke `pr-authoring` and update the PR/MR if one exists, otherwise open a
-  **ready (non-draft)** one against the target from step 1.
+- Invoke `technical-writing` for a PR body and update the PR/MR if one exists,
+  otherwise open a **ready (non-draft)** one against the target from step 1.
 - Print the URL of the PR/MR.
 - Invoke the `ticket-tracker` skill to transition the related ticket.

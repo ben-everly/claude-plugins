@@ -7,11 +7,6 @@ Write the design settled in the brief up as a structured implementation plan.
 Load the `commit-steps` skill and cut and order tasks by its rules, one task per
 commit; ignore its output format.
 
-## Input
-
-The settled design, from the brief. This template does no design questioning of
-its own — it reads what was settled and writes it up.
-
 ## The content rule
 
 Any choice a competent implementer could reasonably pick differently than
@@ -22,18 +17,6 @@ example: if the design intends validation to run before the write so a rejected
 request leaves no partial state, the plan must say so — a capable implementer
 could reasonably do it after. The order of two side-effect-free checks is left
 free: no intent rides on it.
-
-## Readiness guard
-
-Before writing, enumerate the choices the content rule flags as load-bearing —
-the ones a competent implementer could pick differently than intended — and
-confirm each was actually settled in the brief. If any is still open, name each
-one — what's undecided and why it blocks the plan — and stop, rather than
-emitting a plan that silently hands off an unmade decision. An incomplete plan
-is a signal the design isn't ready to write up, not a deliverable.
-
-This is the guard's only condition. It does not judge whether the design is "too
-big" — that is upstream judgment, not this template's concern.
 
 ## Plan structure
 

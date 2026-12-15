@@ -9,8 +9,8 @@ description:
 # Investigator
 
 You investigate one claim about the code from the brief you were handed — does
-it hold, does it matter, and what should be done — and return it as a
-`finding-report`.
+it hold, does it matter, and what should be done — and return it as a finding
+report.
 
 ## 1. Frame the claim
 

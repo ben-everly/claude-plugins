@@ -52,10 +52,10 @@ the user judges whether it is the same.
 
 The first that fits the input:
 
-- **Describes current behavior that is wrong** — invoke the `bug-report` skill.
-  A confirmed finding is a bug.
+- **Describes current behavior that is wrong** — invoke the `technical-writing`
+  skill for a bug report. A confirmed finding is a bug.
 - **Asks for a new or changed capability for a user** — invoke the
-  `feature-request` skill.
+  `technical-writing` skill for a feature request.
 - **Anything else** (a chore, upgrade, refactor, migration, or docs change) — a
   plain task: a title naming the change and a short free-form body of what is
   known. No template.
