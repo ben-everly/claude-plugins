@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.25.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.24.0...development-workflow-v1.25.0) (2026-12-16)
+
+
+### Features
+
+* **development-workflow:** add behavior-decisions skill ([#61](https://github.com/ben-everly/claude-plugins/issues/61)) ([432ef4f](https://github.com/ben-everly/claude-plugins/commit/432ef4fd54f0e498f99dccadd3d33b1de24ebdc1))
+* **development-workflow:** add fix-review skill ([#54](https://github.com/ben-everly/claude-plugins/issues/54)) ([3855b84](https://github.com/ben-everly/claude-plugins/commit/3855b84b8f988808cf8f01804aaa838af6fc6fbc))
+* **development-workflow:** add start-branch skill ([#57](https://github.com/ben-everly/claude-plugins/issues/57)) ([a8bc7f5](https://github.com/ben-everly/claude-plugins/commit/a8bc7f50b5694bfbb96d56d592daddeb93128cc0))
+* **development-workflow:** add structure-decisions skill ([#62](https://github.com/ben-everly/claude-plugins/issues/62)) ([bddda80](https://github.com/ben-everly/claude-plugins/commit/bddda80a284320d4a3a46219e4c397e032d283e1))
+* **development-workflow:** ask for any document type from one skill ([#60](https://github.com/ben-everly/claude-plugins/issues/60)) ([8fec90d](https://github.com/ben-everly/claude-plugins/commit/8fec90d61adaed9f0ef4c0d1ba3ab57260b19d5d))
+* **development-workflow:** commit corrections as fixup! and amend! commits ([#56](https://github.com/ben-everly/claude-plugins/issues/56)) ([34a26c0](https://github.com/ben-everly/claude-plugins/commit/34a26c01f8eb3ebaa29ad24d51a16329e0fc1cc0))
+* **development-workflow:** draft every technical document in its own context ([#59](https://github.com/ben-everly/claude-plugins/issues/59)) ([2f25166](https://github.com/ben-everly/claude-plugins/commit/2f25166f2c9f7b99fffb38f92831fb8d05095ad9))
+
+
+### Bug Fixes
+
+* **development-workflow:** run explicitly requested history rewrites ([#58](https://github.com/ben-everly/claude-plugins/issues/58)) ([bcc5d06](https://github.com/ben-everly/claude-plugins/commit/bcc5d06680eaa80fcf521789da5649f1f799aa40))
+
 ## [1.24.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.23.0...development-workflow-v1.24.0) (2026-12-08)
 
 
