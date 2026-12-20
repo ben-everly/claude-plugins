@@ -12,6 +12,11 @@ Output is tracker-agnostic markdown — Linear, Jira, GitHub Issues, or a paste.
 Load the `quoting` skill and strictly follow it wherever the report shows text
 someone else wrote.
 
+## Audience
+
+Default reader, unless the request names another: Whoever picks up the work: a
+developer who knows the codebase but has not seen this bug.
+
 ## The template
 
 ```markdown

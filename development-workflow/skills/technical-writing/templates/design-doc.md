@@ -8,6 +8,11 @@ altitude, from the brief. This template is the document's format.
 If the design isn't settled enough to fill the load-bearing sections — Design,
 Goals & Non-Goals — say so plainly and name what's still missing.
 
+## Audience
+
+Default reader, unless the request names another: Engineers who review or build
+the design: they know the system but were not in the discussion that settled it.
+
 ## Template
 
 The doc renders these sections, in this order:

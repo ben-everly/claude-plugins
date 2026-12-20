@@ -7,6 +7,12 @@ Write the design settled in the brief up as a structured implementation plan.
 Load the `commit-steps` skill and cut and order tasks by its rules, one task per
 commit; ignore its output format.
 
+## Audience
+
+Default reader, unless the request names another: The implementer who executes
+the plan task by task, often a fresh agent context: they can read the code but
+never saw the design discussion.
+
 ## The content rule
 
 Any choice a competent implementer could reasonably pick differently than

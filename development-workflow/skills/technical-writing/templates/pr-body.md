@@ -2,6 +2,11 @@
 
 Author a PR's **body** as markdown while honoring the repo's conventions.
 
+## Audience
+
+Default reader, unless the request names another: The PR's reviewers: they know
+the codebase but have not seen this change.
+
 ## Ground the body in the actual changes
 
 Author from the real changeset — the diff and the commits against the PR's base

@@ -10,6 +10,11 @@ Output is tracker-agnostic markdown — Linear, Jira, GitHub Issues, or a paste.
 The title renders as the document's first line; whoever files it copies that
 line into the tracker's title field.
 
+## Audience
+
+Default reader, unless the request names another: Whoever triages and builds the
+request: a maintainer who knows the product but not this request.
+
 ## The template
 
 ```markdown

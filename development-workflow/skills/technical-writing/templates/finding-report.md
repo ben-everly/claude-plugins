@@ -13,6 +13,11 @@ One claim per report.
 Load the `quoting` skill and strictly follow it wherever the report shows text
 someone else wrote.
 
+## Audience
+
+Default reader, unless the request names another: The developer deciding whether
+to act on the claim: they know the codebase but have not traced this claim.
+
 ## The template
 
 ```markdown
