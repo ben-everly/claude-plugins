@@ -87,9 +87,9 @@ not inferred from the repo — the slot says what is missing instead.
 
 Not the point of the document, but write down what you have. A bug report is a
 symptom handed to whoever picks the work up, and diagnosis is not what it is
-for. Still, when the brief carries something already worked out — the relevant
-`path:line`s, a mechanism someone traced, a cause already established — it goes
-here rather than being lost between filing and pickup.
+for. Still, when your material carries something already worked out — the
+relevant `path:line`s, a mechanism someone traced, a cause already established —
+it goes here rather than being lost between filing and pickup.
 
 Its bound is the material itself, not a length: the slot records what is in hand
 and never goes to produce more. When there is nothing, the section drops rather

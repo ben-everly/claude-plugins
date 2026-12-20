@@ -19,7 +19,7 @@ guess.
 Resolve the body's structure from the first source that prescribes a body
 structure:
 
-1. **The brief.** A body structure the brief prescribes.
+1. **The user.** A body structure the user prescribed.
 2. **Repo-documented structure**, two kinds that usually compose:
    - a `PULL_REQUEST_TEMPLATE.md` (case-insensitive) in the repo root,
      `.github/`, or `docs/`, or a `PULL_REQUEST_TEMPLATE/` directory under any
