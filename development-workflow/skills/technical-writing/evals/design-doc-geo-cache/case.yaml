@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: design-doc-geo-cache
+expected_outcome: |
+  A design doc for the shared Redis geocoding cache with the template's sections, the decided key/TTL/single-flight, the rejected in-process LRU, Redis-down left open for SRE, and no invented details.
+context:
+  scaffold_script: place-files.sh
