@@ -16,12 +16,12 @@ reader is not in the room and cannot ask a follow-up question.
 The brief names a document type. If one of these matches it, read it and follow
 it strictly:
 
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/bug-report.md`
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/design-doc.md`
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/feature-request.md`
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/finding-report.md`
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/implementation-plan.md`
-- `${CLAUDE_PLUGIN_ROOT}/technical-writer/pr-body.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/bug-report.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/design-doc.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/feature-request.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/finding-report.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/implementation-plan.md`
+- `${CLAUDE_PLUGIN_ROOT}/skills/technical-writing/templates/pr-body.md`
 
 A format the brief prescribes governs the shape over the template. With neither,
 choose the shape the document type implies.

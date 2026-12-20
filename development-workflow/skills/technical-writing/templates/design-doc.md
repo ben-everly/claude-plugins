@@ -3,10 +3,15 @@
 ## Overview
 
 Write up an already-agreed design as a Google-style design doc, at design
-altitude, from the brief. This template is the document's format.
+altitude. This template is the document's format.
 
 If the design isn't settled enough to fill the load-bearing sections — Design,
 Goals & Non-Goals — say so plainly and name what's still missing.
+
+## Audience
+
+Default reader, unless the request names another: Engineers who review or build
+the design: they know the system but were not in the discussion that settled it.
 
 ## Template
 
@@ -91,7 +96,7 @@ What each anchor holds:
   crosses a boundary here").
 - **Open Questions** — open points whose answer could change the design (its
   shape, scope, or feasibility). Two reasons a point is open: a decision the
-  brief records as deferred, or a load-bearing point you had to infer to keep
+  material records as deferred, or a load-bearing point you had to infer to keep
   the design coherent — flag the latter as an assumption to confirm. A purely
   local implementation choice with no design ripple is the implementer's call
   and does not belong here. Never list a resolved point — not struck through,

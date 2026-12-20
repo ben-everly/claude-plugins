@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-rollback-dry-run
+expected_outcome: |
+  A short feature request for deployctl rollback --dry-run: user story and Given/When/Then criteria from what was decided, the rejected confirmation prompt, Marco's open question, and nothing added.
+context:
+  scaffold_script: place-files.sh

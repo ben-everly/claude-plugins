@@ -2,6 +2,11 @@
 
 Author a PR's **body** as markdown while honoring the repo's conventions.
 
+## Audience
+
+Default reader, unless the request names another: The PR's reviewers: they know
+the codebase but have not seen this change.
+
 ## Ground the body in the actual changes
 
 Author from the real changeset — the diff and the commits against the PR's base
@@ -14,7 +19,7 @@ guess.
 Resolve the body's structure from the first source that prescribes a body
 structure:
 
-1. **The brief.** A body structure the brief prescribes.
+1. **The user.** A body structure the user prescribed.
 2. **Repo-documented structure**, two kinds that usually compose:
    - a `PULL_REQUEST_TEMPLATE.md` (case-insensitive) in the repo root,
      `.github/`, or `docs/`, or a `PULL_REQUEST_TEMPLATE/` directory under any

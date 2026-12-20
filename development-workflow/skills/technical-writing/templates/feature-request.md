@@ -10,6 +10,11 @@ Output is tracker-agnostic markdown — Linear, Jira, GitHub Issues, or a paste.
 The title renders as the document's first line; whoever files it copies that
 line into the tracker's title field.
 
+## Audience
+
+Default reader, unless the request names another: Whoever triages and builds the
+request: a maintainer who knows the product but not this request.
+
 ## The template
 
 ```markdown
@@ -53,7 +58,7 @@ Three clauses, none of them filler. Hold the story to INVEST:
   construction. "See which comments I have already answered" is a capability;
   "add a `resolved` column" is a design, and belongs in Technical notes if it
   belongs anywhere.
-- **Valuable** — `As a` names a real role the brief identifies, and `so that`
+- **Valuable** — `As a` names a real role the material identifies, and `so that`
   carries the whole motivation. "As a user" names nobody and constrains nothing.
   A `so that` that merely restates the `I want` in other words is the signal
   that nobody has established why this matters.
