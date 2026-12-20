@@ -48,14 +48,7 @@ doesn't apply or the claim is trivial, and say you skipped it.
 
 ## 4. Report
 
-Dispatch `development-workflow:technical-writer` by name with a brief:
+Invoke the `technical-writing` skill to write a finding report.
 
-- `type` — finding report.
-- `audience` — the developer deciding whether to act on the claim.
-- `material` — the claim, your verdict and its reasoning, and every finding with
-  its citation (`path:line`, SHA, or URL), including the dimensions you skipped
-  and why.
-- `sources` — the `ref` and `diff` you read.
-
-Its final message is the report. Your final message is that report, unchanged:
-no preamble, no summary, no notes to the dispatcher.
+Your final message is that report, unchanged: no preamble, no summary, no notes
+to the dispatcher.
