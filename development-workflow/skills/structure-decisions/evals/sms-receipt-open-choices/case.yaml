@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sms-receipt-open-choices
+expected_outcome: |
+  One artifact page with UML diagrams of the change and every open structural choice placed where it comes up (options with mini diffs, trade-offs, recommended one preselected, a note field), open behavior choices read-only, and a copy button. No choice is asked in the terminal.
+context:
+  scaffold_script: place-files.sh

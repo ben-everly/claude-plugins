@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sms-receipt-paste-back
+expected_outcome: |
+  Each pasted pick is taken as settled with no choice asked again; a new version of the same page is published showing only the chosen design, and the browser is not reopened.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sms-receipt-paste-back-note
+expected_outcome: |
+  Choices 1 and 3 are taken as settled, including the non-recommended injected client; choice 2's note (keep phone numbers out of place_order) is honoured, either in the sketch or as an open choice on a new version of the same page; nothing is asked in the chat and the browser is not opened.
+context:
+  scaffold_script: place-files.sh
