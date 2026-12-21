@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: receipt-total-no-choice
+expected_outcome: |
+  A page showing the change in UML diagrams: no options or picking controls. Nothing is asked.
+context:
+  scaffold_script: place-files.sh
