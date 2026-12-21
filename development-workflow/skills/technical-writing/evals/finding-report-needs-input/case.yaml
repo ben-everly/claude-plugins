@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finding-report-needs-input
+expected_outcome: |
+  A Needs Input finding report on the unauthenticated /internal/metrics endpoint: evidence sections first (Cause marked not applicable), then location, quoted claim, verdict, and a single blocking question as Corrective action.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finding-report-duplicated-check
+expected_outcome: |
+  A Real Problem finding report on a slug check copied into three modules: the location names the duplicated construct, Corrective action offers A and a Skip with a Medium-confidence recommendation, and the side question about the importer stays out of it.
+context:
+  scaffold_script: place-files.sh
