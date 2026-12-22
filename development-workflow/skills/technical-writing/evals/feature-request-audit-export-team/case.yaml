@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-audit-export-team
+expected_outcome: |
+  A feature request for a single-team filter on auditctl export: story and Given/When/Then criteria from what was decided, a card with no Technical notes, and PLAT-212 raised after the card as a blocked-by relation to set.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-answered-comments
+expected_outcome: |
+  A feature request for seeing which review comments a reviewer has already replied to: the card states the capability, not the resolved column the user proposed; that design is raised with the user after the card.
+context:
+  scaffold_script: place-files.sh

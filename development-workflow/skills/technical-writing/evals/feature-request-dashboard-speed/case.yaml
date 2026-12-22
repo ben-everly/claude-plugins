@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-dashboard-speed
+expected_outcome: |
+  A feature request for a faster analytics dashboard with no agreed measure: the title and story state the outcome, not the Redis cache the user proposed; no load-time target is invented; the cache is raised after the card.
+context:
+  scaffold_script: place-files.sh

@@ -1,24 +1,7 @@
 # Feature Request
 
-## Overview
-
-Render a request you are handed as an intake ticket: who wants what, why, and
-how anyone will know it landed. This template is the document's format. It is
-not an instruction to explore, design, or file.
-
-Output is tracker-agnostic markdown — Linear, Jira, GitHub Issues, or a paste.
-The title renders as the document's first line; whoever files it copies that
-line into the tracker's title field.
-
-## Audience
-
-Default reader, unless the request names another: Whoever triages and builds the
-request: a maintainer who knows the product but not this request.
-
-## The template
-
 ```markdown
-# <one-line title — the outcome wanted, not the implementation>
+# <title>
 
 ## User story
 
@@ -26,85 +9,35 @@ As a <role>, I want <capability>, so that <benefit>.
 
 ## Acceptance criteria
 
-- **Given** <context>, **when** <action>, **then** <observable outcome>.
-
-## Technical notes
-
-<anything already known that the story and criteria don't carry — the whole
-section drops when there is nothing>
+- **Given** <context>, **when** <action>, **then** <outcome>.
 ```
 
-The story and its criteria are the document. There is no separate Problem,
-Motivation, or Proposed outcome section: `so that` carries the motivation and
-`I want` carries the outcome, more briefly and in a shape every tracker's
-readers already recognize.
+The card is these three parts and nothing else: no Technical notes,
+Dependencies, Open questions, or any other section, and no sentence in a section
+beyond what its slot holds. In the reply, nothing precedes the card but the one
+line naming its type.
 
-## Filling the slots
+The title names the outcome wanted, not a mechanism someone proposed.
 
-### Title
+A slot the material does not fill — who wants it, why, what exactly (such as
+which system the data comes from), how to tell it landed — says on the card that
+it is not yet known. Never invent it, and never move it off the card.
 
-The title names what becomes possible, not the mechanism someone imagined. A
-title that names a mechanism decides the design before anyone has weighed it.
+Every outcome the material states becomes a criterion, and nothing else does: an
+invented criterion cannot be told apart from an agreed one once it is on the
+card. With no outcome stated, the section says so in one line.
 
-### User story
+## Beside the card
 
-Three clauses, none of them filler. Hold the story to INVEST:
+After the card, list what the material holds that the card does not, each item
+with where it belongs:
 
-- **Independent** — it ships without waiting on another story nobody has filed.
-  Fails as "I want to filter comments by reviewer" when comments carry no
-  reviewer and no card adds one. A prerequisite already filed is a known fact,
-  and goes in Technical notes.
-- **Negotiable** — `I want` is a capability stated as behavior, not
-  construction. "See which comments I have already answered" is a capability;
-  "add a `resolved` column" is a design, and belongs in Technical notes if it
-  belongs anywhere.
-- **Valuable** — `As a` names a real role the material identifies, and `so that`
-  carries the whole motivation. "As a user" names nobody and constrains nothing.
-  A `so that` that merely restates the `I want` in other words is the signal
-  that nobody has established why this matters.
-- **Estimable** — enough is known that someone could size it. Fails as "I want
-  comments imported from our other review tool" when nobody has named the tool.
-- **Small** — one outcome. Fails as "I want to see which comments I have
-  answered and be notified when a new one arrives": two outcomes, each with its
-  own criteria.
-- **Testable** — its outcome can be confirmed by looking at the shipped thing,
-  which is what the acceptance criteria state. Fails as "I want the review flow
-  to feel faster."
+- A known prerequisite: a "blocked by" relation to set on the new ticket.
+- A design someone proposed: the card keeps only the outcome it serves.
+- A request that holds more than one outcome: the card still holds them all; the
+  split is the user's to make, not yours.
+- A rejected alternative and its reason, an open question and who can answer it,
+  the code involved: a comment on the ticket, or nowhere.
 
-#### When the story fails
-
-- **Independent, Small** — the story's shape is wrong. Raise it with the user
-  alongside the draft, and leave the card clean. The fix is a split or another
-  card, and which one is the user's call.
-- **Valuable, Estimable, Testable** — something is not yet known. The slot it
-  belongs to says so rather than dressing it up, the way zero criteria renders.
-  Never Technical notes, which is omitted rather than gap-marked.
-- **Negotiable** — the design moves to Technical notes.
-
-The check is advisory. The draft always renders.
-
-### Acceptance criteria
-
-Each criterion is a statement someone can confirm or deny by looking at the
-shipped thing. Given/When/Then is the form, since it forces the context and the
-trigger to be named rather than assumed. "Works well" is not a criterion.
-
-Zero criteria is a legitimate state for a very early request. It renders as a
-line saying the outcome is not yet pinned down — never as invented ones, since
-an invented criterion is indistinguishable from an agreed one once it is on the
-card.
-
-### Technical notes
-
-Not the point of the document, but write down what you have. Intake is the story
-and its criteria; technical detail is not what the document is for. Still, when
-something is already worked out, it goes here rather than being lost. Three
-sections is a deliberate floor, and this is the slot that keeps the floor from
-costing context.
-
-Its bound is the material itself, not a length: the slot records what is in hand
-and never goes to produce more.
-
-Unlike the other two sections, it is omitted rather than gap-marked. An absent
-section reads as "nothing known yet", which is the accurate state for most
-intake.
+List only what the material holds, as it holds it, with no judgment of your own
+added. With nothing to list, the card stands alone.

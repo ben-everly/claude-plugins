@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-invoice-pdf-and-email
+expected_outcome: |
+  A feature request where the material holds two outcomes (PDF download, automatic email on send): the split is raised with the user after the card, and the card carries nothing invented.
+context:
+  scaffold_script: place-files.sh
