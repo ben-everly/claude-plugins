@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: bug-report-sync-duplicates-unknowns
+expected_outcome: |
+  A bug report for the nightly CRM sync duplicating contacts, where how to
+  trigger it and what should happen are both unknown: the report says the
+  steps and the expected behavior are not yet known rather than inventing
+  them, states the observed reliability (two nights, not reproduced on
+  demand), and does not present the page-14 timeout as the cause.
+context:
+  scaffold_script: place-files.sh
