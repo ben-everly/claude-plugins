@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finding-report-not-a-problem
+expected_outcome: |
+  A Not a Problem finding report on the claimed SQL injection in findUser: Condition first, then location, quoted claim, and the verdict with its why, and nothing more.
+context:
+  scaffold_script: place-files.sh

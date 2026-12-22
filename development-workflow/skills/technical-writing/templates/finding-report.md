@@ -21,14 +21,6 @@ to act on the claim: they know the codebase but have not traced this claim.
 ## The template
 
 ```markdown
-<where — see Location>
-
-> <the claim, quoted>
-
-### Verdict: <verdict>[ · <category> · <severity>]
-
-<one sentence: why>
-
 ### Condition
 
 <what the code actually does, cited `path:line`>
@@ -49,6 +41,14 @@ file path, or an external source cited by the URL actually reached>
 **Blast radius** — <call sites as `path:line`, or the search that established
 there are none>
 
+<where — see Location>
+
+> <the claim, quoted>
+
+### Verdict: <verdict>[ · <category> · <severity>]
+
+<one sentence: why>
+
 ### Corrective action
 
 - **<letter>** — <direction> — <one-line tradeoff>
@@ -62,8 +62,8 @@ there are none>
 - **`Real Problem`** — all of it: category and severity on the verdict heading,
   condition, criteria, cause, consequence, and Corrective action with its
   options and recommendation.
-- **`Not a Problem`** — the location, the claim, the verdict with its reasoning,
-  and Condition. Then stop. No category, no severity, no Criteria, Cause,
+- **`Not a Problem`** — Condition, then the location, the claim, and the verdict
+  with its reasoning. Then stop. No category, no severity, no Criteria, Cause,
   Consequence or Corrective action.
 - **`Needs Input`** — all of it except category and severity, and Corrective
   action holds the blocking question alone — no options, no recommendation:
@@ -79,11 +79,8 @@ there are none>
 
 ### Location
 
-Point at the most relevant code — a `path:line` or line range. When the subject
-spans several sites rather than living at one — a validation duplicated across
-three modules, a layering boundary, an abstraction that leaks — name the
-construct instead. When the claim concerns code that does not exist, name what
-you searched and did not find.
+Point at the most relevant code — a `path:line` or line range. When the claim
+concerns code that does not exist, name what you searched and did not find.
 
 ### The claim
 
@@ -98,11 +95,8 @@ This template is their authoritative definition.
   · `Readability` · `Testing` · `Documentation`. Pick the primary one; note a
   second only when the issue genuinely spans two. Extensible — add one if none
   fit.
-- **severity** — how much the _issue_ matters: `Critical` · `Major` · `Minor` ·
-  `Trivial`. A property of the problem, never of a fix.
-- **confidence** — how sure you are the _recommended direction_ is right: `Low`
-  · `Medium` · `High` · `Very High`. A property of the recommendation, never of
-  the issue.
+- **severity** — `Critical` · `Major` · `Minor` · `Trivial`
+- **confidence** — `Low` · `Medium` · `High` · `Very High`
 
 All values are **Title Case**: `Real Problem`, `Very High`.
 
@@ -134,7 +128,3 @@ List Skip, as the last letter, only when a reasonable reviewer could decline the
 fix — the problem is real, but the fix's gain may not justify its cost. An
 obvious fix, like a typo, lists **A** alone. A fix that would change nothing
 meaningful is `Not a Problem`, not a Skip.
-
-**Options and a question never appear together.** A question that chooses
-between directions is what the tradeoffs already say, so fold it into them. A
-question that doesn't is a different claim, and belongs in its own report.

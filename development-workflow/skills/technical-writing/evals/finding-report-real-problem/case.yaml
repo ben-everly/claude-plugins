@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finding-report-real-problem
+expected_outcome: |
+  A Real Problem finding report on refund() allowing refunds beyond the charge: evidence sections first, then location, quoted claim, verdict, and lettered corrective action with a recommendation, with nothing invented.
+context:
+  scaffold_script: place-files.sh
