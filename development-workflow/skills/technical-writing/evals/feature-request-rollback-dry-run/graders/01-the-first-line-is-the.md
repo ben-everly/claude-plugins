@@ -1,7 +1,8 @@
 ---
 type: llm
-focus: trace
+focus: last_message
 weight: 1
 ---
 
-The first line is the document's title; no preamble or type line precedes it
+The card starts with its title as a heading. A single line naming the document
+type before the card is fine; any other preamble is not.

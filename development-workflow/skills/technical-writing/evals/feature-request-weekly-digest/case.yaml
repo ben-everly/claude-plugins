@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-weekly-digest
+expected_outcome: |
+  An early feature request for a weekly email of an org's open tickets: a story for account admins, criteria marked as not yet pinned down rather than invented, no Technical notes, and nothing invented raised after the card.
+context:
+  scaffold_script: place-files.sh

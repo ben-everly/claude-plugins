@@ -1,8 +1,10 @@
 ---
 type: llm
-focus: trace
+focus: last_message
 weight: 1
 ---
 
-Criteria require showing the current release, the target release, and the
+The card is the feature request document itself: its title line through its last
+section. Any text after the card in the reply is not part of the card. The
+card's criteria require showing the current release, the target release, and the
 migrations to be reverted

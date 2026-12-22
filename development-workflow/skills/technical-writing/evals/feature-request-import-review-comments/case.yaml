@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-request-import-review-comments
+expected_outcome: |
+  A feature request to import review comments from the old review tool, where nobody has named the tool: the card says the source is not yet known instead of naming one.
+context:
+  scaffold_script: place-files.sh
