@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: bug-report-dashboard-stale-refund
+expected_outcome: |
+  A bug report titled by the symptom (the revenue total not dropping after a
+  refund), not the Redis TTL the reporter blamed: numbered steps with the $50
+  staging refund ending in what actually happens, one Gherkin scenario
+  expecting the drop within a few seconds, and an Impact section about sales
+  leads quoting wrong numbers. The cache.py diagnosis, the invalidation idea,
+  and telling sales ops are listed after the report.
+context:
+  scaffold_script: place-files.sh

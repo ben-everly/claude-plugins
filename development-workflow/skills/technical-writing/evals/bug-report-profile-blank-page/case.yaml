@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: bug-report-profile-blank-page
+expected_outcome: |
+  From a three-sentence description, a short bug report: numbered steps ending
+  in what actually happens, and exactly one Gherkin scenario for the expected
+  validation error. No Environment, Evidence, Impact, Summary, or Technical
+  notes sections, no 'not stated' markers for them, and no invented edge
+  cases.
+context:
+  scaffold_script: place-files.sh

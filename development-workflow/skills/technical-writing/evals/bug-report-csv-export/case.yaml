@@ -1,6 +1,10 @@
 schema_version: "1.1"
 name: bug-report-csv-export
 expected_outcome: |
-  A bug report a developer new to this bug can act on: the silent skip of non-ASCII rows in csv_writer.py, reproduced with the observed example, with nothing invented and no conversation traces.
+  A bug report a QA tester can follow: numbered steps with the observed
+  Acme/Müller/Zeta example ending in what actually happens, then one Gherkin
+  scenario for the expected behavior. The csv_writer.py diagnosis, the UTF-8
+  option, the unknown start date, and the November re-run are listed after the
+  report, not in it. Nothing invented, no conversation traces.
 context:
   scaffold_script: place-files.sh

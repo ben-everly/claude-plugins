@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: bug-report-docgen-windows-space
+expected_outcome: |
+  A bug report for docgen build crashing on Windows when the project path
+  contains a space: numbered steps ending in Actual with the quoted error and
+  'every time'; Gherkin with two scenarios (space, and the non-ASCII path the
+  reporter asked to include) whose Given lines place the project on Windows;
+  the traceback in an Evidence section after Expected; the blocked writers and
+  the move-the-folder workaround as impact. The build.py diagnosis is listed
+  after the report.
+context:
+  scaffold_script: place-files.sh

@@ -1,108 +1,56 @@
 # Bug Report
 
-## Overview
+QA follows the steps to see the failure; the fixer turns Expected into
+regression tests.
 
-Render a bug as the report you hand to whoever will pick the work up: what goes
-wrong, how to make it happen, and what was observed. This template is the
-report's format. It is not an instruction to reproduce the bug, diagnose it, or
-file it anywhere.
+Follow the `quoting` skill for any text someone else wrote.
 
-Output is tracker-agnostic markdown — Linear, Jira, GitHub Issues, or a paste.
-
-Load the `quoting` skill and strictly follow it wherever the report shows text
-someone else wrote.
-
-## Audience
-
-Default reader, unless the request names another: Whoever picks up the work: a
-developer who knows the codebase but has not seen this bug.
-
-## The template
-
-```markdown
-# <one-line title — the symptom, not the suspected cause>
-
-## Summary
-
-<what goes wrong, in the reporter's terms>
+````markdown
+# <title>
 
 ## Reproduction
 
-<the minimal steps or command that make it fire, and how reliably — "every run",
-"roughly 1 in 20">
+1. <step>
 
-## Expected vs actual
+**Actual** — <what happens, the error quoted, how reliably it fires>
 
-**Expected** — <what should happen>
+## Expected
 
-**Actual** — <what happens instead>
+```gherkin
+Scenario: <name>
+  Given <context>
+  When <action>
+  Then <outcome>
+```
 
 ## Evidence
 
-<trace, log excerpt, or failing assertion — quoted>
-
 ## Environment
-
-<version, commit SHA, OS, runtime — only what was actually observed>
 
 ## Impact
+````
 
-<who hits this, how often, and whether a workaround exists>
+Reply with the report as markdown, not in a code block.
 
-## Technical notes
+- **Title** — the symptom and the conditions it needs (e.g. the OS), not a
+  cause.
+- **Reproduction, Actual** — only what a tester does and sees, stated as fact,
+  never about the material or who said it. No code locations; no date the
+  material doesn't give.
+- **Always present** — steps, reliability, Expected. One the material lacks says
+  "not yet known"; never invent it. Omit any other missing detail silently.
+- **Expected** — one scenario per case the material gives an expected behavior
+  for, no more: each becomes a test. The reported case is one scenario,
+  mirroring the reproduction with a terse Given/When. Environment needed to
+  reproduce goes in its Given, even if the steps say it.
+- **Actual** quotes the error; a longer trace goes in Evidence.
+- **Evidence, Environment, Impact** — only when the material has them. Impact is
+  who is affected or a workaround, never Actual restated.
 
-<any technical detail already worked out that is worth not losing — the whole
-section drops when there is none>
-```
+## After the report
 
-## Filling the slots
-
-### Title
-
-The title names what was observed, not a theory about the cause. A title that
-guesses the cause anchors everyone who reads it and survives being wrong. Where
-the cause is genuinely established, it belongs in Technical notes, not the
-title.
-
-### Reproduction
-
-The reliability renders alongside the steps rather than being implied by their
-presence. "Fails every run" and "fails roughly 1 in 20" send the reader to
-different work.
-
-When there is a deterministic reproduction, that is what renders — not a
-re-description of it.
-
-### Evidence
-
-A pasted trace, log, or report body is data, and renders as a quote, as the
-`quoting` skill defines.
-
-### Environment
-
-Observed or absent. A version number, an OS, or a runtime that nobody stated is
-not inferred from the repo — the slot says what is missing instead.
-
-### Technical notes
-
-Not the point of the document, but write down what you have. A bug report is a
-symptom handed to whoever picks the work up, and diagnosis is not what it is
-for. Still, when your material carries something already worked out — the
-relevant `path:line`s, a mechanism someone traced, a cause already established —
-it goes here rather than being lost between filing and pickup.
-
-Its bound is the material itself, not a length: the slot records what is in hand
-and never goes to produce more. When there is nothing, the section drops rather
-than gap-marking.
-
-### Every other slot
-
-One with nothing behind it still renders, so the omission is visible rather than
-silent:
-
-```markdown
-## Environment
-
-Not stated — no version, commit, or OS was given, and none is inferred from the
-repo.
-```
+Below a `---` rule, list what the material holds beyond the report, each with
+where it belongs (e.g. a ticket comment): diagnosis (code, mechanism, suspected
+cause); a proposed fix, as an option, never endorsed; follow-ups for after the
+fix; open questions and who can answer them. Add nothing of your own. Nothing to
+list: no rule.
