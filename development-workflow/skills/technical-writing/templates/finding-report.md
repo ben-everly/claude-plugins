@@ -59,9 +59,7 @@ there are none>
 
 ### What renders by verdict
 
-- **`Real Problem`** — all of it: category and severity on the verdict heading,
-  condition, criteria, cause, consequence, and Corrective action with its
-  options and recommendation.
+- **`Real Problem`** — all of it.
 - **`Not a Problem`** — Condition, then the location, the claim, and the verdict
   with its reasoning. Then stop. No category, no severity, no Criteria, Cause,
   Consequence or Corrective action.
@@ -88,8 +86,6 @@ Render it as a quote, as the `quoting` skill defines.
 
 ### Verdict, category, severity, confidence
 
-This template is their authoritative definition.
-
 - **verdict** — `Real Problem` · `Not a Problem` · `Needs Input`
 - **category** — `Correctness` · `Security` · `Performance` · `Maintainability`
   · `Readability` · `Testing` · `Documentation`. Pick the primary one; note a
@@ -97,8 +93,6 @@ This template is their authoritative definition.
   fit.
 - **severity** — `Critical` · `Major` · `Minor` · `Trivial`
 - **confidence** — `Low` · `Medium` · `High` · `Very High`
-
-All values are **Title Case**: `Real Problem`, `Very High`.
 
 `Real Problem` means the claim holds and a fix would change something
 meaningful. `Not a Problem` means it doesn't hold, or a fix would change nothing
@@ -116,15 +110,11 @@ silent:
 Not applicable — the file is new in this branch, so there is no history to read.
 ```
 
-Cite the source when you have one.
-
 ### Corrective action
 
-One bullet per direction, lettered sequentially. Even an obvious single fix is
-**A** — there is no unlabeled "fix it" recommendation, so the user can answer by
-letter.
+One bullet per direction, lettered in order. Even a single obvious fix is **A**,
+so the user can answer by letter.
 
-List Skip, as the last letter, only when a reasonable reviewer could decline the
-fix — the problem is real, but the fix's gain may not justify its cost. An
-obvious fix, like a typo, lists **A** alone. A fix that would change nothing
-meaningful is `Not a Problem`, not a Skip.
+List Skip last, only when a reasonable reviewer could decline the fix because
+its gain may not justify its cost. A fix that would change nothing meaningful
+makes the finding `Not a Problem`.
