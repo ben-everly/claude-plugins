@@ -21,6 +21,8 @@ to act on the claim: they know the codebase but have not traced this claim.
 ## The template
 
 ```markdown
+# <title>
+
 ## Condition
 
 <what the code actually does, cited `path:line`>
@@ -60,9 +62,9 @@ there are none>
 ### What renders by verdict
 
 - **`Real Problem`** — all of it.
-- **`Not a Problem`** — Condition, then the location, the claim, and the verdict
-  with its reasoning. Then stop. No category, no severity, no Criteria, Cause,
-  Consequence or Corrective action.
+- **`Not a Problem`** — the title and Condition, then the location, the claim,
+  and the verdict with its reasoning. Then stop. No category, no severity, no
+  Criteria, Cause, Consequence or Corrective action.
 - **`Needs Input`** — all of it except category and severity, and Corrective
   action holds the blocking question alone — no options, no recommendation:
 
@@ -74,6 +76,11 @@ there are none>
   ```
 
 ## Filling the slots
+
+### Title
+
+The claim's subject and what it asserts, in one line, whatever the verdict: a
+reader scanning a list of reports sees what each is about.
 
 ### Location
 
