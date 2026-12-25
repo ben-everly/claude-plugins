@@ -3,12 +3,16 @@ against what's left on the charge, so you can refund more than was charged." can
 you check if she's right?
 
 **Assistant:** _(Reads `src/billing/refunds.py`, `src/billing/captures.py`,
-greps for callers, runs `git log -L` on `refund`.)_
+greps for callers, runs `git log -L` on `refund`, reads
+`tests/test_refunds.py`.)_
 
 She's right. `refund()` only rejects amounts that are zero or negative
 (`src/billing/refunds.py:8-9`), then posts the credit and bumps
 `charge.refunded` (lines 10-11). Nothing compares `amount` to
 `charge.amount - charge.refunded`.
+
+`tests/test_refunds.py` exercises `refund()` (the zero/negative rejection, and
+the credit posted and `charge.refunded` bumped) and the dispute-sync path.
 
 The sibling `capture()` does bound its amount: `src/billing/captures.py:10-11`
 raises `ValueError` when `amount > charge.authorized - charge.captured`. Refunds

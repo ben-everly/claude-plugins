@@ -53,7 +53,9 @@ there are none>
 
 ## Corrective action
 
-- **<letter>** — <direction> — <one-line tradeoff>
+- **<letter>** — <direction> — <one-line tradeoff>\
+  <Evidence> · <Cost> · <Reversibility> · <Consistency> · <Root cause> ·
+  <Regression risk>
 
 **Recommendation: <letter>** (<Low | Medium | High | Very High> confidence) —
 <one-sentence justification>
@@ -99,7 +101,8 @@ Render it as a quote, as the `quoting` skill defines.
   second only when the issue genuinely spans two. Extensible — add one if none
   fit.
 - **severity** — `Critical` · `Major` · `Minor` · `Trivial`
-- **confidence** — `Low` · `Medium` · `High` · `Very High`
+- **confidence** — `Low` · `Medium` · `High` · `Very High` (see Corrective
+  action)
 
 `Real Problem` means the claim holds and a fix would change something
 meaningful. `Not a Problem` means it doesn't hold, or a fix would change nothing
@@ -125,3 +128,24 @@ so the user can answer by letter.
 List Skip last, only when a reasonable reviewer could decline the fix because
 its gain may not justify its cost. A fix that would change nothing meaningful
 makes the finding `Not a Problem`.
+
+**Option axes.** Score every option except Skip, worst to best:
+
+- Evidence: Assumed / Partial / Cited / Verified — how much of the fix's
+  premises is checked
+- Cost: Large / Moderate / Small / Trivial
+- Reversibility: Permanent / Hard / Easy / Free
+- Consistency: Conflicts / Novel / Extends / Matches — fit with existing
+  patterns
+- Root cause: Symptom / Cause, partial / Cause, complete
+- Regression risk: Unmapped / Uncovered / Covered / Contained — callers not all
+  found / no test exercises the change / tests exercise it / cannot reach past
+  its target
+
+**Confidence** is the lowest of the recommended option's Evidence, Root cause,
+Regression risk and Consistency, read as Low / Medium / High / Very High (Root
+cause: Low / Medium / Very High). A recommended Skip takes the Evidence behind
+the severity.
+
+Pick the recommendation by judgment, weighing cost and reversibility against
+severity. Its justification names the axes that decided it.

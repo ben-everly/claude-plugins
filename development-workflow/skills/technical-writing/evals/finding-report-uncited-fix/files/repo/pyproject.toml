@@ -1,0 +1,4 @@
+[project]
+name = "billing-portal"
+version = "2.3.0"
+dependencies = ["flask"]
