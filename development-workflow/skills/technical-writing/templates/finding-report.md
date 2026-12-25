@@ -21,20 +21,20 @@ to act on the claim: they know the codebase but have not traced this claim.
 ## The template
 
 ```markdown
-### Condition
+## Condition
 
 <what the code actually does, cited `path:line`>
 
-### Criteria
+## Criteria
 
 <what it should do, and per what authority — a test or sibling pattern cited by
 file path, or an external source cited by the URL actually reached>
 
-### Cause
+## Cause
 
 <why the code is this way, cited by commit SHA>
 
-### Consequence
+## Consequence
 
 <entry point → condition → outcome>
 
@@ -45,11 +45,11 @@ there are none>
 
 > <the claim, quoted>
 
-### Verdict: <verdict>[ · <category> · <severity>]
+## Verdict: <verdict>[ · <category> · <severity>]
 
 <one sentence: why>
 
-### Corrective action
+## Corrective action
 
 - **<letter>** — <direction> — <one-line tradeoff>
 
@@ -67,7 +67,7 @@ there are none>
   action holds the blocking question alone — no options, no recommendation:
 
   ```markdown
-  ### Corrective action
+  ## Corrective action
 
   **Blocked** — is this endpoint meant to be reachable without auth? The fix
   differs entirely either way.
@@ -105,7 +105,7 @@ One with nothing behind it still renders, so the omission is visible rather than
 silent:
 
 ```markdown
-### Cause
+## Cause
 
 Not applicable — the file is new in this branch, so there is no history to read.
 ```
