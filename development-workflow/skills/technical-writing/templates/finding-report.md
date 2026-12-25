@@ -38,7 +38,7 @@ file path, or an external source cited by the URL actually reached>
 
 ## Consequence
 
-<entry point → condition → outcome>
+<entry point → condition → outcome, naming everything affected>
 
 **Blast radius** — <call sites as `path:line`, or the search that established
 there are none>
