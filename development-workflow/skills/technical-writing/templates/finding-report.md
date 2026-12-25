@@ -49,6 +49,8 @@ there are none>
 
 ## Verdict: <verdict>[ · <category> · <severity>]
 
+[<Real Problem only: each scored axis and its level, separated by `·`>]
+
 <one sentence: why>
 
 ## Corrective action
@@ -66,9 +68,10 @@ there are none>
 - **`Real Problem`** — all of it.
 - **`Not a Problem`** — the title and Condition, then the location, the claim,
   and the verdict with its reasoning. Then stop. No category, no severity, no
-  Criteria, Cause, Consequence or Corrective action.
-- **`Needs Input`** — all of it except category and severity, and Corrective
-  action holds the blocking question alone — no options, no recommendation:
+  axis line, no Criteria, Cause, Consequence or Corrective action.
+- **`Needs Input`** — all of it except category, severity and the axis line, and
+  Corrective action holds the blocking question alone — no options, no
+  recommendation:
 
   ```markdown
   ## Corrective action
@@ -100,7 +103,7 @@ Render it as a quote, as the `quoting` skill defines.
   · `Readability` · `Testing` · `Documentation`. Pick the primary one; note a
   second only when the issue genuinely spans two. Extensible — add one if none
   fit.
-- **severity** — `Critical` · `Major` · `Minor` · `Trivial`
+- **severity** — `Critical` · `Major` · `Minor` · `Trivial` (see Severity)
 - **confidence** — `Low` · `Medium` · `High` · `Very High` (see Corrective
   action)
 
@@ -108,6 +111,43 @@ Render it as a quote, as the `quoting` skill defines.
 meaningful. `Not a Problem` means it doesn't hold, or a fix would change nothing
 — no real consumer, not actually broken, no correctness or security concern.
 `Needs Input` is reserved for when you cannot even frame the directions.
+
+### Severity
+
+Score a `Real Problem` on the axes for where its harm falls, not its category.
+Levels run worst to best. Each level, here and on the options, is a judgment of
+the report's evidence, not a fact the source must state.
+
+- **Harm while the code runs:** Likelihood (Always / Common path / Edge case /
+  Unusual state / Theoretical), Impact (Data loss or security / Wrong output /
+  Degraded / Cosmetic), Reach (Everyone / Many / Some / Operators only) and
+  Detectability (Silent and permanent / Silent but recoverable / Visible /
+  Loud). When an attacker triggers the harm, read their access as Likelihood: No
+  authentication, remote as Always; Any logged-in user as Common path;
+  Privileged or local as Unusual state; Already compromised as Theoretical.
+- **Harm to people working in the code:** Contact (Hot / Regular / Occasional /
+  Rare) and Cost per contact (Causes bugs / Misleads / Slows / Cosmetic).
+- **Both:** score both sets and take the more severe label.
+
+At runtime the matrix gives the label, then Reach Everyone or Operators only and
+Detectability Silent and permanent or Loud each move it one step up or down. An
+Impact of Data loss or security is never below Major.
+
+| Impact \ Likelihood   | Always   | Common path | Edge case | Unusual state | Theoretical |
+| --------------------- | -------- | ----------- | --------- | ------------- | ----------- |
+| Data loss or security | Critical | Critical    | Major     | Major         | Major       |
+| Wrong output          | Critical | Major       | Major     | Minor         | Minor       |
+| Degraded              | Major    | Minor       | Minor     | Minor         | Trivial     |
+| Cosmetic              | Minor    | Trivial     | Trivial   | Trivial       | Trivial     |
+
+For harm to people working in the code, this matrix alone gives the label:
+
+| Cost per contact \ Contact | Hot     | Regular | Occasional | Rare    |
+| -------------------------- | ------- | ------- | ---------- | ------- |
+| Causes bugs                | Major   | Major   | Minor      | Minor   |
+| Misleads                   | Major   | Minor   | Minor      | Trivial |
+| Slows                      | Minor   | Minor   | Trivial    | Trivial |
+| Cosmetic                   | Trivial | Trivial | Trivial    | Trivial |
 
 ### Condition, Criteria, Cause, Consequence
 
