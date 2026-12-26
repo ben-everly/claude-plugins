@@ -35,6 +35,14 @@ parts it affects as open. A type that fits only one answer has decided it.
   gets its own mini diagram, in the view the choice hinges on, and its
   trade-offs. Mark the recommended option and start it picked. Give each choice
   a free-text note. A settled choice shows only its pick.
+  - Label each choice with its stakes: Scope (External / Cross-module / Module /
+    Local) and its options' worst Reversibility.
+  - Show each option's level, worst to best, on Evidence (Assumed / Partial /
+    Cited / Verified), Cost (Large / Moderate / Small / Trivial), Reversibility
+    (Permanent / Hard / Easy / Free), Consistency (Conflicts / Novel / Extends /
+    Matches), Coupling (Upward or cyclic / Lateral / Downward / None) and
+    Testability (Full system only / Integrated / Seamed / Isolated). The
+    recommendation's reason names the axes that decided it.
 - **Open behavior choices** — listed read-only.
 - **Copy button**, while any structural choice is open — copies one plain-text
   block naming every choice, its pick, and its note.

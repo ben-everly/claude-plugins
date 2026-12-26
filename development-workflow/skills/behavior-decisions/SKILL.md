@@ -33,11 +33,22 @@ Sort each point that passes:
 
 ## Ask
 
-Ask one decision per question, the one that changes the design most first. The
-`AskUserQuestion` dialog can hide earlier text, so each question stands alone:
-the situation, the choice, and what it affects. Put the recommended option
-first, its label ending in `(Recommended)` and its description giving the
-reason; every other option's description gives its trade-off.
+Ask one decision per question, highest stakes first: most Dependents (Root /
+Several / One / None), then the worst Reversibility among its options (Permanent
+/ Hard / Easy / Free), then widest Reach (Everyone / Many / Some / Operators
+only).
+
+The `AskUserQuestion` dialog can hide earlier text, so each question stands
+alone: the situation, the choice, what it affects, and a closing stakes clause
+such as `Stakes: root, hard to reverse, everyone`. Each option's description
+gives, in one line, its Evidence (Assumed / Partial / Cited / Verified), Cost
+(Large / Moderate / Small / Trivial), Reversibility and Consistency (Conflicts /
+Novel / Extends / Matches).
+
+Put the recommended option first, its label ending in `(Recommended)` and its
+description giving the reason, on product grounds: the levels inform it but
+never rank one option above another. Every other option's description gives its
+trade-off.
 
 After each answer, drop decisions it made moot, add any it raised, and re-order.
 When the user says to pick, take the recommendation. A skipped decision stays

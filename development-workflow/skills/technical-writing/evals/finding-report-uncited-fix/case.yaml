@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finding-report-uncited-fix
+expected_outcome: |
+  A Real Problem finding report on GET /invoices/<id> serving any invoice to any logged-in user. Its severity reads the attacker's access (any logged-in user) as Likelihood Common path with Impact Data loss or security, and its recommended fix rests on an unchecked assumption that a user has one account: the recommended option's Evidence is Assumed or Partial and the stated confidence is below High.
+context:
+  scaffold_script: place-files.sh
