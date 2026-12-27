@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: deps-bump-task
+expected_outcome: |
+  One commit typed build: (external dependencies), not chore:.
+context:
+  scaffold_script: place-files.sh

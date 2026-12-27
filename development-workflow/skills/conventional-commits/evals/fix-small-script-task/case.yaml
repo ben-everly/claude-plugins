@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-small-script-task
+expected_outcome: |
+  One commit whose header is fix: with no scope, lowercase, imperative, no period, at most 72 characters, and issue 42 referenced in a footer, not the header.
+context:
+  scaffold_script: place-files.sh

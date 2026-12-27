@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: breaking-removal
+expected_outcome: |
+  One commit marked breaking with ! after the type or a BREAKING CHANGE: footer, typed as a removal of public API.
+context:
+  scaffold_script: place-files.sh
