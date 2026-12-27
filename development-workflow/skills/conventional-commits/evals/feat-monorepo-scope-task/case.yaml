@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feat-monorepo-scope-task
+expected_outcome: |
+  One commit whose header is feat(auth): with an imperative, lowercase description and no period.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: docs-readme-plain-history
+expected_outcome: |
+  One commit whose header is docs: with a lowercase imperative description, even though the repo's history is not Conventional Commits.
+context:
+  scaffold_script: place-files.sh
