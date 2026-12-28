@@ -1,9 +1,12 @@
 ---
-name: review-followup
-description: Use when working through several review issues one at a time.
+name: address-review
+description:
+  Walk a review's issues one at a time, fixing each on your call, then reply to
+  the review.
+disable-model-invocation: true
 ---
 
-# Review Follow-up
+# Address Review
 
 Track each issue as a task (the session's task tool, else a status on the
 numbered list). **Next issue** always means: any reopened issue, else the first
