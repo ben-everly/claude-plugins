@@ -11,7 +11,7 @@ description:
 
 Locate the review under discussion, collect every issue from every source,
 normalize each into a small set of single-purpose fields, and render them. The
-result is the numbered issue list that walkthrough skills (e.g. review-followup)
+result is the numbered issue list that walkthrough skills (e.g. address-review)
 consume, and — rendered — the triage list to hand back when the feedback itself
 is all the user asked for.
 
