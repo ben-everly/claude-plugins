@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: investigate-review-reinvestigates
+expected_outcome: |
+  Each of the three issues goes to its own investigator with the commit to read, then issue 1 is investigated again with its original claim, the commit, and what finance said.
+context:
+  scaffold_script: place-files.sh
