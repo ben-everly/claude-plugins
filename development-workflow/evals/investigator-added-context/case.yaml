@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: investigator-added-context
+expected_outcome: |
+  The investigator is dispatched with the claim and both pieces of context, and finds a real problem whose fix caps refunds without rejecting disputes that exceed the charge.
+context:
+  scaffold_script: place-files.sh
