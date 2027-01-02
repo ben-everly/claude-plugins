@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.25.0...development-workflow-v2.0.0) (2027-01-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* **development-workflow:** the investigate-issue skill is removed. Mention the
+* **development-workflow:** the inline-review skill is removed; use code-review.
+* **development-workflow:** the review-followup skill is now address-review, and Claude no longer invokes it on its own.
+* **development-workflow:** the development-workflow:technical-writer agent is removed. Load the technical-writing skill instead.
+
+### Features
+
+* **development-workflow:** delete inline-review ([#73](https://github.com/ben-everly/claude-plugins/issues/73)) ([6d88f8b](https://github.com/ben-everly/claude-plugins/commit/6d88f8bf7c70ef328863b4d3d734c3714f7230a0))
+* **development-workflow:** delete the technical-writer agent ([#71](https://github.com/ben-everly/claude-plugins/issues/71)) ([cc85b20](https://github.com/ben-everly/claude-plugins/commit/cc85b2047cbd7059488a8ea6e54bd7a6bbfbba7d))
+* **development-workflow:** dispatch the investigator directly ([#74](https://github.com/ben-everly/claude-plugins/issues/74)) ([e108b41](https://github.com/ben-everly/claude-plugins/commit/e108b41353c90fa81f164919727eb7b03a51f920))
+* **development-workflow:** keep commit rules to what Claude misses ([#69](https://github.com/ben-everly/claude-plugins/issues/69)) ([712b430](https://github.com/ben-everly/claude-plugins/commit/712b4301fdc75c2821163681e9ea7794cc13d413))
+* **development-workflow:** rename review-followup to address-review ([#72](https://github.com/ben-everly/claude-plugins/issues/72)) ([59eb1a7](https://github.com/ben-everly/claude-plugins/commit/59eb1a7b10c737ab49364de6091535b0cdc736e1))
+
 ## [1.25.0](https://github.com/ben-everly/claude-plugins/compare/development-workflow-v1.24.0...development-workflow-v1.25.0) (2026-12-26)
 
 
