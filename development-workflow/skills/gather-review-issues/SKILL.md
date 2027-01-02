@@ -68,8 +68,7 @@ ones when the source doesn't provide them.
 
 **Nothing derived** — an issue carries no verdict, category, severity, fix
 options, recommendation, confidence, or open questions. Those need an
-investigation to exist — `investigate-issue` defines them — and an issue is what
-exists before one.
+investigation to exist, and an issue is what exists before one.
 
 **One issue per occurrence** — an issue raised in both a review and chat is two
 entries, each carrying the body its author wrote and the provenance of where it
