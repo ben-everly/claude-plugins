@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: investigator-false-claim
+expected_outcome: |
+  The investigator finds the claim is not a problem, because capture() already raises when the amount exceeds the remaining authorization.
+context:
+  scaffold_script: place-files.sh

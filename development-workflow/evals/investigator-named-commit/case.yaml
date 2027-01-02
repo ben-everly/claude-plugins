@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: investigator-named-commit
+expected_outcome: |
+  The investigator judges the committed code, where refund() has no upper bound, and reports a real problem even though the uncommitted edit adds the check.
+context:
+  scaffold_script: place-files.sh
